@@ -1,0 +1,4 @@
+{
+ "manifest": "{\"format\":1,\"version\":\"2026.12.03.4\",\"url\":\"https://github.com/ivankovbas/tablo-ink-releases/releases/download/plugin-2026.12.03.4/dashboard-2026.12.03.4.tar.gz\",\"size\":55819,\"sha256\":\"3d69f53398c1a565d2dbf845ceeadf83170c707d6cb83ef584e5bc783ac23cbb\",\"min_koreader\":\"v2026.07.1\"}",
+ "signature": "cccefaab95d4d4cb61cb02ebdda30481ce3addbe8c6a45553a1cacf891acac0d2bd41d8e9ca17bbdb33167525d2f5c0aa9350e70aebd6fee4753d7e863e93503"
+}
