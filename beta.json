@@ -1,4 +1,4 @@
 {
- "manifest": "{\"format\":1,\"version\":\"2026.12.08.1\",\"url\":\"https://github.com/ivankovbas/tablo-ink-releases/releases/download/plugin-2026.12.08.1/dashboard-2026.12.08.1.tar.gz\",\"size\":57515,\"sha256\":\"e5819ed21a090ca0513e24cf468f5164ab5acf7a20908f2fae98647865fc171c\",\"min_koreader\":\"v2026.07.1\"}",
- "signature": "6bbf3b2d1ef4fe894a028265fca7710f7f61caf598304de9e13d75f246a79ea76be89841740fddf67bccccca07a155a12343fe68576987c44e886e5613118a0a"
+ "manifest": "{\"format\":1,\"version\":\"2026.12.08.2\",\"url\":\"https://github.com/ivankovbas/tablo-ink-releases/releases/download/plugin-2026.12.08.2/dashboard-2026.12.08.2.tar.gz\",\"size\":57416,\"sha256\":\"a57c1b6bc0edbb5278ffb3901ee69e82fb990479014708454335531497181d77\",\"min_koreader\":\"v2026.07.1\"}",
+ "signature": "d08a51883a8c176a517a55345ee22c197dbf0187c45449db0db621bda8902f13a86a5d586e93b22dd43a212cece4c457a1d3ac91db8c9daa40418225f028150b"
 }
